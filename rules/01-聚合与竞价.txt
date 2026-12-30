@@ -1,0 +1,25 @@
+# 广告聚合平台 / 竞价 / 素材下发
+# 这类域名只服务广告 SDK，拦了不会影响 App 正常功能
+
+# ---- 国内聚合 ----
+toponad.com
+anythinktech.com
+tradplusad.com
+bridgeoos.com
+shenshiads.com
+statisticslinks.com
+sigmob.com
+sigmob.cn
+sigmob-cn.com
+mintegral.com
+mtgglobals.com
+adview.com
+adview.cn
+
+# ---- 海外聚合 / 竞价（国内 App 出海用的同一批 SDK）----
+applovin.com
+ironsrc.com
+fyber.com
+digitalturbine.com
+moloco.com
+appnext.com
