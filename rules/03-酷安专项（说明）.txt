@@ -1,0 +1,13 @@
+# 酷安（com.coolapk.market）专项说明
+#
+# 结论：酷安的开屏广告和信息流广告由 api.coolapk.com 返回的 JSON 里的 ad 字段下发，
+# 与正常内容完全同域名，域名层拦不了 —— 拦了 api.coolapk.com 酷安直接白屏。
+#
+# 实测（2026-12-30 拆 base.apk 扫 dex）：酷安只接了这些广告相关域名：
+#   cn-api.anythinktech.com / adx.anythinktech.com / cn-tk / se / ssapi / cn-da  → 01 号文件已覆盖
+#   api-access.pangolin-sdk-toutiao.com / ...1.com / ...-b.com                  → 00 号文件已覆盖
+#   adx-strategy-api-cn.statisticslinks.com / adx-micro.statisticslinks.com     → 01 号文件已覆盖
+#   api.coolapk.com / m.coolapk.com / image.coolapk.com                          → 不能拦
+#
+# 所以：这个文件故意不放域名。要去酷安自家的开屏/信息流，得靠 LSPosed 模块（如 Ads Kill），
+# 或者以后自己写 hook，不是规则库能解决的事。
