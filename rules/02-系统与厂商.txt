@@ -1,0 +1,18 @@
+# 系统 / 厂商自带广告与推荐位
+# 本机是三星 SM-S9480，所以三星那条最关键；
+# 其他厂商的条目留着，换机或给别的设备用时直接抄
+
+# ---- 三星（中国区安装器 / 应用推荐广告位）----
+ad-survey.com
+
+# ---- 小米（广告与统计）----
+api.ad.xiaomi.com
+ad.xiaomi.com
+data.mistat.xiaomi.com
+
+# ---- 华为 / 荣耀 ----
+ads.huawei.com
+ppsc.huawei.com
+
+# ---- OPPO / realme / 一加 ----
+adsfs.oppomobile.com
