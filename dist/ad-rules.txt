@@ -1,0 +1,25 @@
+# 自维护广告规则库 —— 由 build.py 生成，勿手改
+# 生成时间：2026-12-30 11:04   规则条数：16
+# 已与 Core.java 内置清单去重（跳过内置条目 76 条）
+
+# ---- 00-国内SDK.txt ----
+DOMAIN-SUFFIX,adsmind.gdtimg.com,REJECT
+DOMAIN-SUFFIX,qzs.gdtimg.com,REJECT
+DOMAIN-SUFFIX,sdk.e.qq.com,REJECT
+DOMAIN-SUFFIX,snowflake.qq.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
+DOMAIN-SUFFIX,gromore.com,REJECT
+DOMAIN-SUFFIX,ctobsnssdk.com,REJECT
+DOMAIN-SUFFIX,open.e.kuaishou.com,REJECT
+
+# ---- 01-聚合与竞价.txt ----
+DOMAIN-SUFFIX,tradplusad.com,REJECT
+DOMAIN-SUFFIX,bridgeoos.com,REJECT
+DOMAIN-SUFFIX,shenshiads.com,REJECT
+DOMAIN-SUFFIX,sigmob.cn,REJECT
+DOMAIN-SUFFIX,adview.cn,REJECT
+
+# ---- 02-系统与厂商.txt ----
+DOMAIN-SUFFIX,api.ad.xiaomi.com,REJECT
+DOMAIN-SUFFIX,ad.xiaomi.com,REJECT
+DOMAIN-SUFFIX,data.mistat.xiaomi.com,REJECT
