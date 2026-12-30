@@ -1,0 +1,49 @@
+# 国内广告 / 统计 SDK 域名
+# 一行一个域名；支持 *.xxx.com 通配（只匹配该层级）
+# 以 # 开头是注释，空行忽略
+# 只收「纯广告 / 纯上报」域名，App 主接口、推送、图片、支付一律不进这里
+
+# ---- 腾讯优量汇 / 广点通 ----
+ad.qq.com
+gdt.qq.com
+e.qq.com
+pgdt.gtimg.cn
+adsmind.gdtimg.com
+qzs.gdtimg.com
+sdk.e.qq.com
+snowflake.qq.com
+
+# ---- 字节穿山甲 / Pangle / GroMore ----
+pangolin-sdk-toutiao.com
+pangolin-sdk-toutiao-a.com
+pangolin-sdk-toutiao-b.com
+pangolin-sdk-toutiao-c.com
+pangolin-sdk-toutiao1.com
+pglstatp-toutiao.com
+pgltt.com
+gromore.com
+pangle.io
+ctobsnssdk.com
+
+# ---- 百度联盟 ----
+mobads.baidu.com
+mobads-logs.baidu.com
+cpro.baidu.com
+pos.baidu.com
+cpro.baidustatic.com
+ubmcmm.baidustatic.com
+cbjs.baidu.com
+
+# ---- 阿里妈妈 / TanX ----
+tanx.com
+alimama.com
+mmstat.com
+
+# ---- 快手联盟 ----
+adkwai.com
+open.e.kuaishou.com
+
+# ---- 华为 / OPPO 广告平台 ----
+ads.huawei.com
+ppsc.huawei.com
+adsfs.oppomobile.com
